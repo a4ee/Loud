@@ -21,3 +21,10 @@ dependencyResolutionManagement {
 
 rootProject.name = "Loud"
 include(":app")
+include(":core:domain")
+include(":cpre:data")
+include(":core:data")
+include(":core:database")
+include(":core:firebase")
+include(":core:ui")
+include(":core:network")
