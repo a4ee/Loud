@@ -3,7 +3,7 @@ package com.example.core.network.api
 import com.google.gson.annotations.SerializedName
 
 
-data class TrendingPlaylistResponse(
+data class PlaylistsResponse(
     @SerializedName("data")
     val data: List<PlaylistResponse>
 )
@@ -26,7 +26,7 @@ data class TrackResponse(
     @SerializedName("track_id")
     val trackId: Long = 0,
     @SerializedName("title")
-    val titile: String = "",
+    val title: String = "",
     @SerializedName("description")
     val description: String? = null,
     @SerializedName("genre")
@@ -45,4 +45,9 @@ data class Artwork(
     @SerializedName("480x480")
     val size1000x1000: String? = null,
 
+)
+
+data class TracksResponse(
+    @SerializedName("data")
+    val data: List<TrackResponse>
 )
