@@ -1,6 +1,7 @@
 package com.example.feature.mainscreen.domain.usecase
 
 import com.example.feature.mainscreen.domain.model.Track
+import com.example.feature.mainscreen.domain.repository.TrackRepository
 import javax.inject.Inject
 
 class GetTrendingTracksUseCase @Inject constructor(
